@@ -292,3 +292,18 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .mobile-bar { position: fixed; inset: auto 0 0; z-index: 40; display: grid; grid-template-columns: 1fr 1.5fr; gap: 10px; padding: 11px 12px; background: var(--white); border-top: 1px solid var(--line); transition: transform .2s; }
   .mobile-bar.is-hidden { transform: translateY(100%); visibility: hidden; }
 }
+
+/* Header between phone and desktop widths */
+.logo span, .nav a, .text-link { white-space: nowrap; }
+@media (max-width: 1160px) {
+  .site-header { gap: 24px; }
+  .nav { gap: 20px; }
+  .header-actions .text-link { display: none; }
+}
+@media (min-width: 761px) and (max-width: 940px) {
+  .logo { margin-right: auto; }
+  .menu-btn { display: block; order: 3; }
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 8px var(--pad) 16px; background: var(--night); border-bottom: 1px solid #2b2c31; }
+  .nav.is-open { display: flex; }
+  .nav a { padding: 14px 0; font-size: 1.125rem; }
+}
