@@ -1,0 +1,4 @@
+# Local preview tools, not part of the site
+.claude/
+Thumbs.db
+desktop.ini
